@@ -17,9 +17,9 @@
   --bg-card-light: #ffffffb0;
 
   /* Images de fond */
-  --bg-light: url(https://i.ibb.co/3twwJV7/orig-1.jpg);
-  --bg-dark: url(https://i.ibb.co/x8jHPjnM/orig-2.jpg);
-  --logo-url: url(https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/International_Pok%C3%A9mon_logo.svg/960px-International_Pok%C3%A9mon_logo.svg.png);
+  --bg-light: url(https://res.cloudinary.com/dtz0urit6/image/upload/q_auto,f_jpg/cloudinary-tools-uploads/teymaeivdjkrmuobge2b);
+  --bg-dark: url(https://res.cloudinary.com/dtz0urit6/image/upload/q_auto,f_jpg/cloudinary-tools-uploads/teymaeivdjkrmuobge2b);
+  --logo-url: url(https://res.cloudinary.com/dtz0urit6/image/upload/q_auto,f_jpg/cloudinary-tools-uploads/yp6myijx319dfwxjjtsp);
 
   /* Polices */
   --font-primary: "Segoe UI", sans-serif;
