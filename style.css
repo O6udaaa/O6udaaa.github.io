@@ -9,8 +9,8 @@ body, p, span, div, h1, h2, h3, h4, a, button, td, th, li, blockquote {
     image-rendering: pixelated !important;
 }
 
-/* 2. Ретро-фон всей страницы: 8-битное звёздное небо + эффект старого ТВ */
-html, body {
+/* 2. Ретро-фон всей страницы: пробиваемся поверх контейнеров OGS */
+html, body, #main-content, #app, main, [class*="Profile"], [class*="profile"] {
     background-color: #0b0b16 !important;
     background-image: 
         /* Эффект полос старого монитора (Scanlines) */
@@ -34,10 +34,8 @@ html, body {
         40px 60px,
         20px 30px !important;
         
-    background-attachment: fixed !important; /* Фон красиво фиксируется при прокрутке */
+    background-attachment: fixed !important;
     color: #ffffff !important;
-    font-size: 10px !important;
-    line-height: 1.7 !important;
 }
 
 /* 3. Главное RPG-окно с пиксельной текстурой внутри */
