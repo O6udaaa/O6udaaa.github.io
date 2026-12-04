@@ -94,3 +94,56 @@ blockquote a {
     color: #f8b800 !important;
     text-decoration: underline !important;
 }
+
+/* === 7. МИНИ-ГОБАН НА ЧИСТОМ CSS (ЧЕРЕЗ ТЕГ TABLE) === */
+blockquote table {
+    border-collapse: collapse !important;
+    background-color: #d89b3c !important; /* Ретро-дерево гобана */
+    border: 4px solid #ffffff !important;
+    box-shadow: 4px 4px 0px #000000 !important;
+    margin: 16px 0 !important;
+}
+
+blockquote td {
+    width: 24px !important;
+    height: 24px !important;
+    border: 2px solid #2b1d0e !important; /* Пиксельные линии доски */
+    text-align: center !important;
+    vertical-align: middle !important;
+    padding: 0 !important;
+    font-size: 14px !important;
+    line-height: 1 !important;
+}
+
+/* Чёрный и белый 8-битные камни (используем теги b и i внутри таблицы) */
+blockquote td b {
+    display: inline-block !important;
+    width: 16px !important;
+    height: 16px !important;
+    background-color: #111111 !important;
+    border: 2px solid #555555 !important;
+    box-shadow: 2px 2px 0px #000000 !important;
+}
+
+blockquote td i {
+    display: inline-block !important;
+    width: 16px !important;
+    height: 16px !important;
+    background-color: #ffffff !important;
+    border: 2px solid #aaaaaa !important;
+    box-shadow: 2px 2px 0px #000000 !important;
+}
+
+/* === 8. МИГАЮЩАЯ РЕКТРО-НАДПИСЬ ВНИЗУ === */
+@keyframes blink-retro {
+    0%, 49% { opacity: 1; }
+    50%, 100% { opacity: 0; }
+}
+
+blockquote em {
+    font-style: normal !important;
+    color: #00e8d8 !important;
+    animation: blink-retro 1.2s infinite !important;
+    display: inline-block !important;
+    margin-top: 12px !important;
+}
