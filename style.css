@@ -87,3 +87,97 @@ button:hover {
     margin-bottom: 10px;
     display: block;
 }
+
+/* === ДОПОЛНЕНИЯ ДЛЯ БЛОКА "О СЕБЕ" (RPG СТАТЫ И XP) === */
+
+.retro-stats {
+    margin: 15px 0;
+    border-top: 2px dashed #555577;
+    border-bottom: 2px dashed #555577;
+    padding: 12px 0;
+}
+
+.retro-stat-row {
+    margin-bottom: 8px;
+}
+
+.retro-label {
+    color: var(--accent-green);
+}
+
+/* Пиксельная полоска опыта (XP Bar) */
+.xp-container {
+    margin-top: 12px;
+}
+
+.xp-bar-border {
+    width: 100%;
+    height: 18px;
+    background-color: #0f0f1b;
+    border: 2px solid var(--border-light);
+    padding: 2px;
+    margin-top: 6px;
+}
+
+.xp-bar-fill {
+    height: 100%;
+    width: 65%; /* <-- Меняйте этот процент по мере роста вашего ранга! */
+    background: repeating-linear-gradient(
+        90deg,
+        var(--accent-gold),
+        var(--accent-gold) 8px,
+        #b8860b 8px,
+        #b8860b 10px
+    );
+}
+
+/* Мини-бейдж (достижение) */
+.retro-badge {
+    display: inline-block;
+    background-color: var(--accent-red);
+    color: #ffffff;
+    padding: 4px 8px;
+    margin: 6px 6px 0 0;
+    border: 2px solid #ffffff;
+    font-size: 9px;
+}
+Используйте код с осторожностью.
+
+Шаг 2: Обновите HTML в поле «О себе» на OGS
+
+Замените текст в настройках профиля OGS на этот шаблон (подставив свои данные в строчки про фусэки и стиль):
+html
+<link rel="stylesheet" href="https://googleapis.com">
+<link rel="stylesheet" type="text/css" href="https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/style.css">
+
+<div class="retro-box">
+  <span class="retro-title">★ PLAYER 1 READY! ★</span>
+  <p>Добро пожаловать в мой профиль! Всегда рад хорошей партии в Го.</p>
+
+  <!-- Блок характеристик персонажа -->
+  <div class="retro-stats">
+    <div class="retro-stat-row">
+      <span class="retro-label">▶ ФУСЭКИ:</span> Сан-сан / Китайское
+    </div>
+    <div class="retro-stat-row">
+      <span class="retro-label">▶ СТИЛЬ:</span> Агрессивное сабаки
+    </div>
+    <div class="retro-stat-row">
+      <span class="retro-label">▶ КОНТРОЛЬ:</span> Фишер / Бёёми
+    </div>
+  </div>
+
+  <!-- Полоска прогресса до следующего ранга -->
+  <div class="xp-container">
+    <span class="retro-label">NEXT RANK XP (65%):</span>
+    <div class="xp-bar-border">
+      <div class="xp-bar-fill"></div>
+    </div>
+  </div>
+
+  <!-- Достижения / Инвентарь -->
+  <div style="margin-top: 14px;">
+    <span class="retro-badge">⚔ ГОТОВ К БОЮ</span>
+    <span class="retro-badge">☕ БЕЗ ОТМЕНЫ ХОДА</span>
+  </div>
+</div>
