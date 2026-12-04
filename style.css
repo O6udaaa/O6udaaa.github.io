@@ -1,15 +1,15 @@
 /* =========================================================
-   8-BIT RETRO PROFILE FOR OGS (СТАБИЛЬНАЯ ВЕРСИЯ БЕЗ @KEYFRAMES)
+   8-BIT RETRO PROFILE FOR OGS (ФИНАЛЬНАЯ ПОЛИРОВКА)
    ========================================================= */
 
-/* 1. Пиксельный шрифт и сброс скруглений */
-p, span, div, h1, h2, h3, h4, a, li, blockquote, code, td {
+/* 1. Пиксельный шрифт для всего блока */
+p, span, div, h1, h2, h3, h4, a, li, blockquote, code, td, pre {
     font-family: 'Press Start 2P', monospace !important;
     border-radius: 0px !important;
     image-rendering: pixelated !important;
 }
 
-/* 2. Главный экран с 8-битным звёздным фоном и эффектом старого ТВ */
+/* 2. Главный экран с 8-битным звёздным небом и эффектом старого ТВ */
 blockquote {
     background-color: #0b0b16 !important;
     background-image: 
@@ -33,7 +33,7 @@ blockquote {
         0 0 0 8px #f8b800,
         8px 8px 0 8px rgba(0, 0, 0, 0.85) !important;
     padding: 20px !important;
-    margin: 15px 6px !important;
+    margin: 12px 8px 20px 8px !important;
     color: #ffffff !important;
     font-size: 10px !important;
     line-height: 1.8 !important;
@@ -71,13 +71,25 @@ blockquote li strong {
     color: #00e8d8 !important;
 }
 
-/* 6. Мини-гобан на чистом CSS */
+/* 6. Чёткая 8-битная полоска прогресса (тег pre) */
+blockquote pre {
+    background-color: #000000 !important;
+    border: 2px solid #ffffff !important;
+    padding: 6px 10px !important;
+    margin: 8px 0 14px 0 !important;
+    color: #f8b800 !important;
+    font-size: 10px !important;
+    display: inline-block !important;
+    box-shadow: 3px 3px 0px #000000 !important;
+}
+
+/* 7. Мини-гобан на чистом CSS */
 blockquote table {
     border-collapse: collapse !important;
     background-color: #d89b3c !important;
     border: 4px solid #ffffff !important;
     box-shadow: 4px 4px 0px #000000 !important;
-    margin: 16px 0 !important;
+    margin: 14px 0 !important;
 }
 
 blockquote td {
@@ -92,8 +104,8 @@ blockquote td {
 /* Чёрный и белый 8-битные камни */
 blockquote td b {
     display: inline-block !important;
-    width: 16px !important;
-    height: 16px !important;
+    width: 15px !important;
+    height: 15px !important;
     background-color: #111111 !important;
     border: 2px solid #555555 !important;
     box-shadow: 2px 2px 0px #000000 !important;
@@ -101,35 +113,30 @@ blockquote td b {
 
 blockquote td i {
     display: inline-block !important;
-    width: 16px !important;
-    height: 16px !important;
+    width: 15px !important;
+    height: 15px !important;
     background-color: #ffffff !important;
     border: 2px solid #aaaaaa !important;
     box-shadow: 2px 2px 0px #000000 !important;
 }
 
-/* 7. Бейджи достижений */
+/* 8. Бейджи достижений */
 blockquote code {
     display: inline-block !important;
     background-color: #e40058 !important;
     color: #ffffff !important;
-    padding: 5px 8px !important;
-    margin: 4px 6px 4px 0 !important;
+    padding: 6px 10px !important;
+    margin: 6px 8px 4px 0 !important;
     border: 2px solid #ffffff !important;
     box-shadow: 3px 3px 0px #000000 !important;
     font-size: 9px !important;
 }
 
-/* 8. Яркая ретро-надпись внизу (без @keyframes) */
+/* 9. Неоновая ретро-надпись внизу */
 blockquote em {
     font-style: normal !important;
     color: #00e8d8 !important;
     text-shadow: 2px 2px 0px #000000 !important;
     display: inline-block !important;
-    margin-top: 12px !important;
-}
-
-blockquote a {
-    color: #f8b800 !important;
-    text-decoration: underline !important;
+    margin-top: 14px !important;
 }
