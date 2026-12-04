@@ -1,183 +1,82 @@
 /* =========================================================
-   8-BIT RETRO PROFILE THEME FOR ONLINE-GO.COM (OGS)
+   8-BIT RETRO PROFILE FOR OGS (TAG-BASED, ANTI-SANITIZER)
    ========================================================= */
 
-:root {
-    --bg-retro: #0f0f1b;        /* Тёмный фон в стиле NES */
-    --panel-retro: #1a1a2e;     /* Фон RPG-окон */
-    --border-light: #ffffff;    /* Белая пиксельная рамка */
-    --accent-gold: #f8b800;     /* Ретро-золото */
-    --accent-green: #00a800;    /* 8-битный зелёный */
-    --accent-red: #e40058;      /* 8-битный красный */
-}
-
-/* 1. Пиксельный шрифт и жёсткие углы для элементов профиля */
-body, p, span, div, h1, h2, h3, h4, a, button, td, th {
+/* 1. Пиксельный шрифт и сброс скруглений */
+body, p, span, div, h1, h2, h3, h4, a, button, td, th, li, blockquote {
     font-family: 'Press Start 2P', monospace !important;
     border-radius: 0px !important;
     image-rendering: pixelated !important;
 }
 
 body {
-    background-color: var(--bg-retro) !important;
-    color: var(--border-light) !important;
-    font-size: 11px !important;
+    background-color: #0f0f1b !important;
+    color: #ffffff !important;
+    font-size: 10px !important;
     line-height: 1.7 !important;
 }
 
-/* 2. Оформление карточек, блоков статистики и истории игр */
-.panel, .card, table, 
-[class*="panel"], [class*="Panel"],
-[class*="card"], [class*="Card"],
-[class*="profile"], [class*="Profile"] {
-    background-color: var(--panel-retro) !important;
-    border: 3px solid var(--border-light) !important;
-    box-shadow: 5px 5px 0px #000000 !important;
-    color: var(--border-light) !important;
+/* 2. Главное RPG-окно (используем стандартный тег blockquote!) */
+blockquote {
+    background-color: #000000 !important;
+    border: 4px solid #ffffff !important;
+    box-shadow: 
+        0 0 0 4px #000000,
+        0 0 0 8px #f8b800,
+        8px 8px 0 8px rgba(0, 0, 0, 0.85) !important;
+    padding: 16px !important;
+    margin: 16px 8px !important;
+    color: #ffffff !important;
 }
 
-/* 3. Аватар игрока в пиксельной рамке */
-img[class*="avatar"], .avatar img {
-    border: 4px solid var(--accent-gold) !important;
-    box-shadow: 4px 4px 0px #000000 !important;
-}
-
-/* 4. Заголовки разделов в стиле старых игр */
+/* 3. Заголовки внутри профиля */
 h1, h2, h3, h4 {
-    color: var(--accent-gold) !important;
+    color: #f8b800 !important;
     text-shadow: 2px 2px 0px #000000 !important;
     text-transform: uppercase !important;
 }
 
-/* 5. Ссылки и кнопки (Вызвать на игру, Добавить в друзья) */
+/* 4. Разделительная пиксельная линия (тег hr) */
+hr {
+    border: none !important;
+    border-top: 3px dashed #555577 !important;
+    margin: 14px 0 !important;
+}
+
+/* 5. Список характеристик (теги ul и li) */
+blockquote ul {
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin: 10px 0 !important;
+}
+
+blockquote li {
+    margin-bottom: 8px !important;
+}
+
+blockquote li strong {
+    color: #00a800 !important; /* Зелёные лейблы статов */
+}
+
+/* 6. Бейджи / достижения (используем тег code!) */
+blockquote code {
+    display: inline-block !important;
+    background-color: #e40058 !important;
+    color: #ffffff !important;
+    padding: 4px 8px !important;
+    margin: 4px 6px 4px 0 !important;
+    border: 2px solid #ffffff !important;
+    font-size: 9px !important;
+}
+
+/* 7. Системные блоки самого сайта (карточки, таблицы игр) */
+table, aside, section, [class*="panel"], [class*="card"] {
+    background-color: #1a1a2e !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: 4px 4px 0px #000000 !important;
+    color: #ffffff !important;
+}
+
 a {
-    color: var(--accent-gold) !important;
-    text-decoration: none !important;
+    color: #f8b800 !important;
 }
-
-a:hover {
-    color: var(--accent-green) !important;
-}
-
-button {
-    background-color: #2b2b44 !important;
-    color: var(--border-light) !important;
-    border: 2px solid var(--border-light) !important;
-    box-shadow: 3px 3px 0px #000000 !important;
-    text-transform: uppercase !important;
-}
-
-button:hover {
-    background-color: var(--accent-gold) !important;
-    color: #000000 !important;
-}
-
-/* 6. Специальный блок для вашего приветствия "О себе" */
-.retro-box {
-    background-color: #000000;
-    border: 4px solid var(--border-light);
-    box-shadow: 0 0 0 4px #000000, 0 0 0 8px var(--accent-gold);
-    padding: 16px;
-    margin: 15px 5px;
-    color: var(--border-light);
-}
-
-.retro-title {
-    color: var(--accent-gold);
-    margin-bottom: 10px;
-    display: block;
-}
-
-/* === ДОПОЛНЕНИЯ ДЛЯ БЛОКА "О СЕБЕ" (RPG СТАТЫ И XP) === */
-
-.retro-stats {
-    margin: 15px 0;
-    border-top: 2px dashed #555577;
-    border-bottom: 2px dashed #555577;
-    padding: 12px 0;
-}
-
-.retro-stat-row {
-    margin-bottom: 8px;
-}
-
-.retro-label {
-    color: var(--accent-green);
-}
-
-/* Пиксельная полоска опыта (XP Bar) */
-.xp-container {
-    margin-top: 12px;
-}
-
-.xp-bar-border {
-    width: 100%;
-    height: 18px;
-    background-color: #0f0f1b;
-    border: 2px solid var(--border-light);
-    padding: 2px;
-    margin-top: 6px;
-}
-
-.xp-bar-fill {
-    height: 100%;
-    width: 65%; /* <-- Меняйте этот процент по мере роста вашего ранга! */
-    background: repeating-linear-gradient(
-        90deg,
-        var(--accent-gold),
-        var(--accent-gold) 8px,
-        #b8860b 8px,
-        #b8860b 10px
-    );
-}
-
-/* Мини-бейдж (достижение) */
-.retro-badge {
-    display: inline-block;
-    background-color: var(--accent-red);
-    color: #ffffff;
-    padding: 4px 8px;
-    margin: 6px 6px 0 0;
-    border: 2px solid #ffffff;
-    font-size: 9px;
-}
-Используйте код с осторожностью.
-
-Шаг 2: Обновите HTML в поле «О себе» на OGS
-
-Замените текст в настройках профиля OGS на этот шаблон (подставив свои данные в строчки про фусэки и стиль):
-html
-<link rel="stylesheet" href="https://googleapis.com">
-<link rel="stylesheet" type="text/css" href="https://ВАШ_ЛОГИН.github.io/ВАШ_РЕПОЗИТОРИЙ/style.css">
-
-<div class="retro-box">
-  <span class="retro-title">★ PLAYER 1 READY! ★</span>
-  <p>Добро пожаловать в мой профиль! Всегда рад хорошей партии в Го.</p>
-
-  <!-- Блок характеристик персонажа -->
-  <div class="retro-stats">
-    <div class="retro-stat-row">
-      <span class="retro-label">▶ ФУСЭКИ:</span> Сан-сан / Китайское
-    </div>
-    <div class="retro-stat-row">
-      <span class="retro-label">▶ СТИЛЬ:</span> Агрессивное сабаки
-    </div>
-    <div class="retro-stat-row">
-      <span class="retro-label">▶ КОНТРОЛЬ:</span> Фишер / Бёёми
-    </div>
-  </div>
-
-  <!-- Полоска прогресса до следующего ранга -->
-  <div class="xp-container">
-    <span class="retro-label">NEXT RANK XP (65%):</span>
-    <div class="xp-bar-border">
-      <div class="xp-bar-fill"></div>
-    </div>
-  </div>
-
-  <!-- Достижения / Инвентарь -->
-  <div style="margin-top: 14px;">
-    <span class="retro-badge">⚔ ГОТОВ К БОЮ</span>
-    <span class="retro-badge">☕ БЕЗ ОТМЕНЫ ХОДА</span>
-  </div>
-</div>
