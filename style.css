@@ -1,9 +1,9 @@
 /* =========================================================
-   8-BIT RETRO PROFILE FOR OGS (ВНУТРИ ОБЛАСТИ ПРОФИЛЯ)
+   8-BIT RETRO PROFILE FOR OGS (СТАБИЛЬНАЯ ВЕРСИЯ БЕЗ @KEYFRAMES)
    ========================================================= */
 
-/* 1. Пиксельный шрифт для всего текста */
-p, span, div, h1, h2, h3, h4, a, li, blockquote, code {
+/* 1. Пиксельный шрифт и сброс скруглений */
+p, span, div, h1, h2, h3, h4, a, li, blockquote, code, td {
     font-family: 'Press Start 2P', monospace !important;
     border-radius: 0px !important;
     image-rendering: pixelated !important;
@@ -13,27 +13,20 @@ p, span, div, h1, h2, h3, h4, a, li, blockquote, code {
 blockquote {
     background-color: #0b0b16 !important;
     background-image: 
-        /* Полосы старого ЭЛТ-монитора */
         linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.45) 50%),
-        /* Золотые 8-битные звёзды */
         radial-gradient(#f8b800 2px, transparent 2px),
-        /* Бирюзовые пиксели */
         radial-gradient(#00e8d8 2px, transparent 2px),
-        /* Мелкие белые звёзды */
         radial-gradient(#ffffff 1px, transparent 1px) !important;
-    
     background-size: 
         100% 4px,
         140px 140px,
         95px 95px,
         60px 60px !important;
-        
     background-position: 
         0 0,
         10px 15px,
         50px 70px,
         25px 35px !important;
-
     border: 4px solid #ffffff !important;
     box-shadow: 
         0 0 0 4px #000000,
@@ -78,27 +71,10 @@ blockquote li strong {
     color: #00e8d8 !important;
 }
 
-/* 6. Бейджи достижений */
-blockquote code {
-    display: inline-block !important;
-    background-color: #e40058 !important;
-    color: #ffffff !important;
-    padding: 5px 8px !important;
-    margin: 4px 6px 4px 0 !important;
-    border: 2px solid #ffffff !important;
-    box-shadow: 3px 3px 0px #000000 !important;
-    font-size: 9px !important;
-}
-
-blockquote a {
-    color: #f8b800 !important;
-    text-decoration: underline !important;
-}
-
-/* === 7. МИНИ-ГОБАН НА ЧИСТОМ CSS (ЧЕРЕЗ ТЕГ TABLE) === */
+/* 6. Мини-гобан на чистом CSS */
 blockquote table {
     border-collapse: collapse !important;
-    background-color: #d89b3c !important; /* Ретро-дерево гобана */
+    background-color: #d89b3c !important;
     border: 4px solid #ffffff !important;
     box-shadow: 4px 4px 0px #000000 !important;
     margin: 16px 0 !important;
@@ -107,15 +83,13 @@ blockquote table {
 blockquote td {
     width: 24px !important;
     height: 24px !important;
-    border: 2px solid #2b1d0e !important; /* Пиксельные линии доски */
+    border: 2px solid #2b1d0e !important;
     text-align: center !important;
     vertical-align: middle !important;
     padding: 0 !important;
-    font-size: 14px !important;
-    line-height: 1 !important;
 }
 
-/* Чёрный и белый 8-битные камни (используем теги b и i внутри таблицы) */
+/* Чёрный и белый 8-битные камни */
 blockquote td b {
     display: inline-block !important;
     width: 16px !important;
@@ -134,16 +108,28 @@ blockquote td i {
     box-shadow: 2px 2px 0px #000000 !important;
 }
 
-/* === 8. МИГАЮЩАЯ РЕКТРО-НАДПИСЬ ВНИЗУ === */
-@keyframes blink-retro {
-    0%, 49% { opacity: 1; }
-    50%, 100% { opacity: 0; }
+/* 7. Бейджи достижений */
+blockquote code {
+    display: inline-block !important;
+    background-color: #e40058 !important;
+    color: #ffffff !important;
+    padding: 5px 8px !important;
+    margin: 4px 6px 4px 0 !important;
+    border: 2px solid #ffffff !important;
+    box-shadow: 3px 3px 0px #000000 !important;
+    font-size: 9px !important;
 }
 
+/* 8. Яркая ретро-надпись внизу (без @keyframes) */
 blockquote em {
     font-style: normal !important;
     color: #00e8d8 !important;
-    animation: blink-retro 1.2s infinite !important;
+    text-shadow: 2px 2px 0px #000000 !important;
     display: inline-block !important;
     margin-top: 12px !important;
+}
+
+blockquote a {
+    color: #f8b800 !important;
+    text-decoration: underline !important;
 }
